@@ -1,0 +1,26 @@
+export const metadata = {
+  title: "Terms of Service",
+  description: "Terms of service for Pace Calculator.",
+};
+
+export default function TermsPage() {
+  return (
+    <article className="copy-block">
+      <h1>Terms of Service</h1>
+      <p>
+        Pace Calculator is provided for general informational use. We aim for accuracy, but training
+        decisions and race planning remain your responsibility.
+      </p>
+      <h2>Acceptable use</h2>
+      <ul className="inline-list">
+        <li>Do not misuse the site, interfere with service, or attempt unauthorized access.</li>
+        <li>Do not rely on the calculator as medical, coaching, or legal advice.</li>
+      </ul>
+      <h2>Availability</h2>
+      <p>
+        We may update, improve, or remove features at any time. Continued use of the site means you
+        accept the current terms.
+      </p>
+    </article>
+  );
+}
